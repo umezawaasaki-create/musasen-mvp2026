@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ムサセン 2026 MVP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 表彰式の格調。黒・金・チャコールのみ、細い金罫。
+   IDEA: 球団の表彰盾／記念プレート
+   PICTURE: 金縁エンブレム＋1位の大きな得票数
+   COLOUR/TYPE: チャコール地 #3b3b3b、黒プレート、金 #c8b58c。M PLUS 1p数字＋ゴシックの名前
+   LAYOUT: 中央寄せの見出し→順位プレートを縦に並べ、各プレート内にコメント一覧 */
+:root{color-scheme:dark;--bg:#3b3b3b;--plate:#111;--plate2:#1a1a1a;--gold:#c8b58c;--gold2:#e3d3ab;--ink:#ece6d8;--mute:#a39c8c;--line:rgba(200,181,140,.35)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{text-align:center;padding:clamp(36px,6vw,72px) 16px 28px}
+.hero img{width:clamp(110px,18vw,150px);height:auto;display:block;margin:0 auto 22px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+.hero h1{font:700 clamp(30px,5vw,46px)/1.1 "M PLUS 1p",sans-serif;color:var(--gold);margin:0;letter-spacing:.04em}
+.hero h1 span{display:block;font:700 clamp(15px,2vw,18px)/1.4 "Noto Sans JP",sans-serif;color:var(--ink);margin-top:10px;letter-spacing:.2em}
+.meta{margin:18px auto 0;display:flex;gap:10px 28px;justify-content:center;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.meta b{color:var(--gold2);font:700 18px "M PLUS 1p",sans-serif;margin-right:4px}
+.rule{width:min(560px,80%);height:1px;margin:26px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+</style>
+<header class="hero">
+<img src="logo.png" alt="ムサセン エンブレム">
+<h1>2026 MVP<span>投 票 結 果</span></h1>
+<div class="meta"><div>投票期間 11.30 – 12.05</div></div>
+<div class="rule"></div>
+</header>
+<style>
+main{max-width:860px;margin:0 auto;padding:0 max(4vw,14px) 64px;display:grid;gap:18px}
+.p{background:linear-gradient(180deg,var(--plate2),var(--plate));border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 28px rgba(0,0,0,.35);overflow:hidden}
+.p.top{border:2px solid var(--gold);box-shadow:0 0 0 5px var(--plate),0 0 0 6px var(--line),0 14px 36px rgba(0,0,0,.45)}
+.hd{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(12px,3vw,28px);padding:clamp(16px,3vw,26px) clamp(16px,3.5vw,32px)}
+.rk{width:88px;height:88px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 40px "M PLUS 1p",sans-serif;color:var(--gold);text-align:center;line-height:1}
+.rk small{font:700 .5em "Noto Sans JP",sans-serif;margin-left:1px}
+.top .rk{background:var(--gold);color:#111}
+.nm{font:900 clamp(30px,6vw,52px)/1.15 "Noto Sans JP",sans-serif;color:var(--gold2);overflow-wrap:anywhere}
+
+.bar{height:4px;background:rgba(255,255,255,.07);border-radius:2px;margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#8f7c56,var(--gold));transform-origin:left;animation:g 1s ease-out both}
+@keyframes g{from{transform:scaleX(0)}}
+.vt{text-align:right;white-space:nowrap}
+.vt b{font:700 clamp(46px,9vw,80px)/.9 "M PLUS 1p",sans-serif;color:var(--gold)}
+.vt span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+ul{list-style:none;margin:0;padding:4px clamp(16px,3.5vw,32px) 18px;border-top:1px solid var(--line)}
+li{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px dashed rgba(200,181,140,.18)}
+li:last-child{border-bottom:0}
+li time{font:500 13px "M PLUS 1p",sans-serif;color:var(--gold);padding-top:2px;white-space:nowrap}
+li p{margin:0;font-size:16px;line-height:1.7}
+li p.dup{color:var(--mute)}
+@media(max-width:600px){
+ .hero{padding:28px 14px 18px}.hero img{width:92px;margin-bottom:14px}
+ .hero h1{font-size:30px}.hero h1 span{font-size:14px;margin-top:6px}
+ .meta{gap:4px 18px;font-size:13px;margin-top:12px}.meta b{font-size:16px}.rule{margin-top:18px}
+ main{padding:0 10px 40px;gap:12px}
+ .p.top{box-shadow:0 0 0 3px var(--plate),0 0 0 4px var(--line),0 10px 24px rgba(0,0,0,.45)}
+ .hd{grid-template-columns:60px minmax(0,1fr) auto;gap:12px;padding:14px 14px 12px}
+ .rk{width:60px;height:60px;font-size:28px;border-width:1.5px}
+ .nm{font-size:clamp(24px,7.4vw,30px)}
+ .bar{margin-top:8px;height:3px}
+ .vt b{font-size:clamp(40px,12vw,52px)}.vt span{font-size:11px;margin-top:2px}
+ ul{padding:2px 14px 10px}
+ li{grid-template-columns:minmax(0,1fr);gap:2px;padding:10px 0}
+ li time{font-size:12px;padding:0}
+ li p{font-size:15px;line-height:1.65}
+ footer{font-size:12px;padding-bottom:32px}
+}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 48px}
+</style>
+<main id="list"></main>
+<footer>集計元：ムサセン2026MVP 投票フォーム</footer>
+<script>
+{
+const D=[{"n": "ガクちゃん", "c": [["11.30", "ピッチャー裏方ともに頼もしいですね"], ["11.30", "打撃と中継ぎ、それと試合後コメントはモチベあがりました！"], ["12.04", "おもしろい"], ["12.05", "成長"], ["12.05", "測定にも連れて行ってくれましたし、試合でもいいピッチングでした！"], ["12.05", "おもしろい"], ["12.05", "素晴らしい記録仕事とピッチング"], ["12.05", "素晴らしい記録仕事とピッチング！"]]}, {"n": "おおちゃん", "c": [["11.30", "守りの流れ悪い苦しいシーンでショーバン捌きまくってくれました"], ["12.02", "ファーストの守備最高！1番打者として高打率！"], ["12.02", "いつもナイスバッティング！あと意外と？走ってる。"], ["12.04", "2票目。シルバースラッガーにゴールデングラブな活躍"], ["12.04", "打撃の爆発力とファーストでかなりアウト稼いでると思う！"], ["12.05", "攻守の要。いくつアウトを拾ったか"], ["12.05", "よく打つ"], ["12.05", "怪我をしながらも通年で活躍した根性とセンス！"]]}, {"n": "青木", "c": [["11.30", "ナイスピッチングでした！"], ["11.30", "リーグ首位チームの勝ち頭だから"], ["12.02", "安定したピッチングとモチベーション維持が素晴らしい！"], ["12.04", "コンディショニングに裏付けされた万全の投球！"], ["12.05", "どんどん凄くなっている"], ["12.05", "登板のたびに試合を作っていたし、バッティングでも毎回良いところでヒット打ってた印象です！"], ["12.05", "寒くても大雨でも安定したナイスピッチング。完投もすごい。"], ["12.05", "絶対的なエースとしての安心感で通年投げ続けた！"]]}, {"n": "そくちゃん", "c": [["12.02", "笑顔がいい！"], ["12.02", "自責点０の夢の実現を一緒に見させてもらいました！あと、駒沢でのＨＲも意外性の一発で最高でした！ムサセンの二刀流としてこれからも頑張ってください！しっかり守るのでじゃんじゃん僕のところに打たせてください！失点にはなっても自責点にはさせません！"], ["12.04", "圧倒的な防御率！"], ["12.05", "ナイスピッチング"], ["12.05", "最後の失点が惜しかったけどそれまで無失点だったのはすごい。"]]}, {"n": "あべ", "c": [["12.04", "3票目。センターの定位置を早くも守備で掴んだ伸びの大きさ。"], ["12.04", "みんな献身的で笑顔素敵"], ["12.04", "守備の貢献度大きい、昨シーズンからの成長度合いはチーム1"]]}, {"n": "エミリー", "c": [["11.30", "今シーズンこれだけ出場できたのはエミリーさんが息子の面倒見てくれてたおかげです"], ["12.02", "去年に続きナイスカメラマン！いつも素敵に笑顔で話してくれて、チャーミングさにモチベーション上がります。"]]}, {"n": "前田ルイ", "c": [["11.30", "チームへの馴染み、そしてホームラン！"]]}, {"n": "ヤスパン", "c": [["12.05", "ナイスバッティング"]]}, {"n": "しんぺい", "c": [["12.05", "私をこのチームに誘ってくれたので"]]}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const max=D[0].c.length,total=D.reduce((a,x)=>a+x.c.length,0);
+let rank=0,prev=-1;
+const html=D.map((x,i)=>{const v=x.c.length;if(v!==prev){rank=i+1;prev=v}
+return `<section class="p${rank===1?' top':''}"><div class="hd">
+<div class="rk"><div>${rank}<small>位</small></div></div>
+<div class="nmw"><div class="nm">${esc(x.n)}</div><div class="bar"><i style="width:${v/max*100}%"></i></div></div>
+<div class="vt"><b>${v}</b><span>票</span></div></div>
+<ul>${x.c.map(([d,c])=>`<li><time>${esc(d)}</time><p>${esc(c)}</p></li>`).join('')}</ul></section>`}).join('');
+document.getElementById('list').innerHTML=html;
+}
+</script>
+</body></html>
